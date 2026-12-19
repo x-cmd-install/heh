@@ -44,12 +44,22 @@ Total: **2,418** lines of code across **22** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 1 | 4 | 3 | 0 | 0 | 7 |
-| last720d | 2024-12-28 | 2 | 18 | 3 | 0 | 2 | 18 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 1 | 4 | 3 | 0 | 0 | 7 |
+| last720d | 2024-12-29 | 2 | 18 | 3 | 0 | 2 | 18 |
+
+## Distribution status
+
+Reported by **15** distros on [repology.org](https://repology.org/project/heh). **11** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.6.3` | ✅ latest |
+| Nix unstable | `0.6.3` | ✅ latest |
+| Alpine edge | `0.6.3` | ✅ latest |
 
 ## Improve this data
 
@@ -60,4 +70,4 @@ Install metadata for heh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:03:13Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:58:57Z._

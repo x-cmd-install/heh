@@ -1,23 +1,12 @@
-- repo: nix_stable_25_11
+- repo: arch
+  subrepo: extra
   srcname: heh
-  visiblename: heh
-  version: 0.6.1
-  origversion: null
-  status: outdated
-  summary: Cross-platform terminal UI used for modifying file data in hex or ASCII
-  maintainers:
-    - peterhebden6@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
-  srcname: heh
+  binname: heh
   visiblename: heh
   version: 0.6.3
-  origversion: null
+  origversion: 0.6.3-3
   status: newest
-  summary: Cross-platform terminal UI used for modifying file data in hex or ASCII
-  maintainers:
-    - peterhebden6@gmail.com
+  summary: A terminal UI to edit bytes by the nibble
   licenses:
     - MIT
 - repo: alpine_edge
@@ -44,17 +33,6 @@
   summary: A terminal UI to edit bytes by the nibble (documentation)
   maintainers:
     - orhunparmaksiz@gmail.com
-  licenses:
-    - MIT
-- repo: arch
-  subrepo: extra
-  srcname: heh
-  binname: heh
-  visiblename: heh
-  version: 0.6.3
-  origversion: 0.6.3-3
-  status: newest
-  summary: A terminal UI to edit bytes by the nibble
   licenses:
     - MIT
 - repo: gentoo_ovl_guru
@@ -110,7 +88,7 @@
   binname: heh
   visiblename: heh
   version: 0.6.3
-  origversion: 0.6.3-1
+  origversion: 0.6.3-3
   status: newest
   summary: A terminal UI to edit bytes by the nibble
   licenses:
@@ -154,6 +132,28 @@
   version: 0.6.1
   origversion: null
   status: outdated
+  summary: Cross-platform terminal UI used for modifying file data in hex or ASCII
+  maintainers:
+    - peterhebden6@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: heh
+  visiblename: heh
+  version: 0.6.1
+  origversion: null
+  status: outdated
+  summary: Cross-platform terminal UI used for modifying file data in hex or ASCII
+  maintainers:
+    - peterhebden6@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: heh
+  visiblename: heh
+  version: 0.6.3
+  origversion: null
+  status: newest
   summary: Cross-platform terminal UI used for modifying file data in hex or ASCII
   maintainers:
     - peterhebden6@gmail.com
